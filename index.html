@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diseño y Desarrollo Web - Germán Crespo</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { margin: 0; font-family: sans-serif; display: flex; flex-direction: column; min-height: 100vh; }
+
+        /* Encabezado Celeste */
+        header { background-color: #87CEEB; color: #000; padding: 25px; text-align: center; font-weight: bold; }
+
+        /* Sección Hero con fondo futurista */
+        .hero { 
+            flex: 1;
+            background: url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&q=80&w=1600') center/cover; 
+            padding: 80px 20px; 
+            text-align: center; 
+            color: #fff;
+        }
+        
+        .hero h2 { margin-bottom: 60px; text-shadow: 2px 2px 6px #000; font-size: 2.2rem; }
+
+        .cards-container { display: flex; justify-content: center; gap: 50px; flex-wrap: wrap; margin-bottom: 60px; }
+
+        /* Cuadros con movimiento */
+        .card { 
+            background: rgba(255, 255, 255, 0.9); color: #333; padding: 40px; border-radius: 15px; 
+            width: 300px; text-align: center; border: 1px solid #ccc;
+            transition: transform 0.3s ease;
+        }
+        .card:hover { transform: translateY(-15px); }
+        .card h3 { margin-top: 0; color: #000; }
+        .card p { font-weight: bold; color: #000; }
+
+        /* Footer Negro (Redes + Contactame + Copyright) */
+        .contact-footer { background-color: #000; color: gold; padding: 30px; text-align: center; }
+        
+        .contact-title { color: gold; font-weight: bold; margin-bottom: 15px; display: block; }
+        .social-links-footer { display: flex; justify-content: center; gap: 40px; margin-bottom: 20px; }
+        .social-links-footer a { color: #fff; text-decoration: none; font-size: 1.5rem; }
+        
+        .fa-instagram { color: #E1306C; }
+        .fa-whatsapp { color: #25D366; }
+        .fa-envelope { color: #fff; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DISEÑO y DESARROLLO WEB</h1>
+    </header>
+
+    <section class="hero">
+        <h2>Impulsamos tu presencia en internet</h2>
+        
+        <div class="cards-container">
+            <div class="card">
+                <h3>Web Apps</h3>
+                <p>Diseño y Desarrollo Web</p>
+            </div>
+            <div class="card">
+                <h3>Diseño Web</h3>
+                <p>Sitio web a medida y apps y sistemas de negocios</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="contact-footer">
+        <span class="contact-title">CONTACTAME</span>
+        <div class="social-links-footer">
+            <a href="https://instagram.com/ger_crespo" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://wa.me/543644468164" target="_blank"><i class="fab fa-whatsapp"></i></a>
+            <a href="mailto:gercresposp@gmail.com"><i class="fas fa-envelope"></i></a>
+        </div>
+        <p>© 2026 Derecho reservado - Página creada por Germán Crespo</p>
+    </footer>
+
+</body>
+</html>
